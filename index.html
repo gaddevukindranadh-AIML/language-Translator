@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Language Translator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>🌐 Language Translator</h1>
+    <p>Translate text between different languages</p>
+
+    <div class="languages">
+        <select id="source">
+            <option value="en">English</option>
+            <option value="te">Telugu</option>
+            <option value="hi">Hindi</option>
+            <option value="ta">Tamil</option>
+            <option value="fr">French</option>
+        </select>
+
+        <button id="swap">⇄</button>
+
+        <select id="target">
+            <option value="te">Telugu</option>
+            <option value="en">English</option>
+            <option value="hi">Hindi</option>
+            <option value="ta">Tamil</option>
+            <option value="fr">French</option>
+        </select>
+    </div>
+
+    <textarea id="inputText"
+        placeholder="Enter text here..."></textarea>
+
+    <button id="translate">Translate</button>
+
+    <h3>Translated Text</h3>
+
+    <textarea id="outputText"
+        placeholder="Translation appears here..."
+        readonly></textarea>
+
+    <button id="copy">Copy Translation</button>
+
+    <p id="status"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
